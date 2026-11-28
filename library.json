@@ -1,0 +1,8 @@
+{
+  "name": "tamp-c",
+  "version": "1.0.0",
+  "build": {
+    "srcDir": "tamp/_c_src/tamp",
+    "includeDir": "tamp/_c_src/tamp/include"
+  }
+}
